@@ -35,6 +35,21 @@ def plain(s):
     s = re.sub(r'[{}^_*`]', ' ', s)
     return re.sub(r'\s+', ' ', html.unescape(s)).strip()
 
+import hashlib
+def perm_for(key):
+    h = int(hashlib.sha256(key.encode()).hexdigest(), 16)
+    p = [0, 1, 2, 3]
+    for k in range(3, 0, -1):  # deterministic Fisher-Yates
+        j = h % (k + 1); h //= (k + 1); p[k], p[j] = p[j], p[k]
+    return p  # new position i shows old option p[i]
+def shuffle_q(q):
+    m = dict(q['mcq']); p = perm_for(q['id'] + 'c')
+    m['options'] = [q['mcq']['options'][k] for k in p]; m['answer'] = p.index(q['mcq']['answer'])
+    q['wrong'] = [q['wrong'][k] for k in p]; q['mcq'] = m
+    pr = dict(q['practice']); p = perm_for(q['id'] + 'p')
+    pr['options'] = [q['practice']['options'][k] for k in p]; pr['answer'] = p.index(q['practice']['answer'])
+    pr['explain'] = re.sub(r'\[\[([A-D])\]\]', lambda mm: LETTERS[p.index(LETTERS.index(mm.group(1)))], pr['explain'])
+    q['practice'] = pr
 MODULES = []
 for n in range(1, 7):
     m = importlib.import_module(f'm{n}')
@@ -44,6 +59,7 @@ for n in range(1, 7):
         q = dict(q); q['n'] = i + 1; q['mod'] = n
         q['id'] = f'm{n}-q{i+1:02d}'
         q['original'] = ORIG[str(n)][i]
+        shuffle_q(q)
         mod['questions'].append(q)
     MODULES.append(mod)
 ALLQ = [q for m in MODULES for q in m['questions']]
