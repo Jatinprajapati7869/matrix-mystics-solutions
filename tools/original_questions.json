@@ -1,0 +1,67 @@
+{
+ "1": [
+  "<p>Ram and Lakshman were two brothers, Ram’s pocket money was twice as much as Lakshman. The good boy that Ram and Lakshman were, they did not spend their pocket money on anything. They instead saved the same in their piggy bank. Every week, they would check their savings so far. Assume the first week’s savings was \\((R_1,L_1)\\) and second week’s \\((R_2,L_2)\\) and so on. They try plotting their weekly savings on a graph sheet. How will the points look like?</p>",
+  "<p>Atul’s house is centered at origin \\((0,0)\\) he walks straight (along the x-axis) for 2 units and then takes a left and walks 1 unit to reach Bala’s house, after that he takes a right turn and walks for one unit and then a left turn and walks for one unit and reaches Chetan’s house. He continues in a similar style, takes a right turn 1 unit and then left turn one unit and reaches Divya’s house. Are the houses of Bala, Chetan and Divya on a straight line? What is the equation of this line? Plot this on Geogebra</p>",
+  "<p>Plot the lines \\(y=x\\), \\(y=2x\\), \\(y=10x\\).</p>",
+  "<p>Observe that they all pass through the origin. Why?</p>",
+  "<p>Plot \\(y=2x+1\\). Observe, Why doesn’t it pass through the origin?</p>",
+  "<p>Plot \\(y=ax+b\\), with \\(a\\) and \\(b\\) as parameters which you should be able to vary. What do you observe?</p>",
+  "<p>Consider the following simultaneous equation:</p>\n\n    <p>\\(2x+3y=7\\) <br />\n\\(3x+4y=10\\) <br /></p>\n\n    <p>Do you see a 2x2 matrix here? What is the importance of seeing a matrix in this problem? Why study matrices in general?<br />Do you observe that this problem can be retold as: <br />\\(\\left( \\begin{matrix} 2 &amp; 3 \\\\3 &amp; 4 \\\\\\end{matrix}\\right)\\)\n\\(\\left(\n\\begin{matrix}\nx\\\\\ny\\\\\n\\end{matrix}\n\\right)\\)\n=\\(\\left(\n\\begin{matrix}\n7\\\\\n10\\\\\n\\end{matrix}\n\\right)\\)</p>",
+  "<p>Consider a simple function \\(f(x) = 3x+2\\). This function is invertible right? Can you tell us what is \\(\\alpha\\) such that \\(f(\\alpha)=17\\)? Is such an \\(\\alpha\\) unique? How did you find such an \\(\\alpha?\\). Is this always possible?</p>",
+  "<p>Consider the function \\(f(x)=x^2-10\\), what is \\(f(5)\\)?</p>",
+  "<p>Consider the function \\(f(x)=x^2-10\\), if \\(f(\\alpha)=54\\), what is \\(\\alpha\\)?</p>",
+  "<p>Consider the function \\(g(x)=x^3-x^2-10x+2\\), if \\(g(x)=-22\\) what is \\(x\\)?</p>",
+  "<p>Do you know what is \\(\\mathbb{R}, \\mathbb{R}^2 and\\ \\mathbb{R}^3\\) ?</p>",
+  "<p>Consider the function \\(\\phi : \\mathbb{R}^2\\rightarrow \\mathbb{R}^2\\) defined by \\(\\phi (x,y)=(2x+3y,3x+4y)\\). What has this to do with the previous question?</p>",
+  "<p>Is the function \\(\\phi\\) invertible? In the question above on matrices, we see that it is of the form \\(A\\vec{x}=b\\). Note that we can invert the matrix, using the method that was taught to us in our high school to find out the value for the variables \\(x\\) and \\(y\\). This is one of the many applications of matrices.</p>",
+  "<p>We will now see matrices as functions. Instead of \\(\\phi\\) we will write the matrix itself: <br />\\(\\left( \\begin{matrix} 2 &amp; 3 \\\\3 &amp; 4 \\\\\\end{matrix}\\right) : \\mathbb{R}^2 \\rightarrow \\mathbb{R}^2\\).</p>",
+  "<p>Consider the function \\(\\left( \\begin{matrix} 1 &amp; 2 \\\\2 &amp; 4 \\\\\\end{matrix}\\right) : \\mathbb{R}^2 \\rightarrow \\mathbb{R}^2\\). This matrix takes a few elements to the origin. What are those elements? Plot this using Geogebra.</p>"
+ ],
+ "2": [
+  "\\(A\\) is assigned \\(0\\), \\(B:1\\), \\(C:2\\), and so on up to \\(Z:25\\)<br />\nAssume you denoted every letter with a number, as given in the table above.<br /> You need to encrypt the word \\(SUDARSHANA\\) which stands for the numbers: \\(18, 20, 3, 0, 17, 18, 7, 0, 13,0\\). <br />\nYou encrypt this using a matrix given by : \\(\\left( \\begin{matrix} 2 &amp; 3 \\\\3 &amp; 4 \\\\\\end{matrix}\\right)\\). <br />\nSo \\(SUDARSHANA\\) will end up becoming: \\(96, 134, 6, 9, 88, 123, 14, 21, 26, 39\\). <br />\nGiven these numbers, how will you decrypt the message and get back \\(SUDARSHANA\\)?<br />. This is a well known cryptographic protocol called the Hill Cipher. You can read more online.",
+  "<p>We encounter equations very often in our lives. Consider for example, the following situation at <strong><em>Baker’s Cafe</em></strong>. The manager has a very important estimate to make. Mostly, visitors at his cafe happen to be families and they are often comprised of Children and/or Adults. He observes that there are 3 adults and 1 child at a table and their bill turns out to be Rs.1200/-. There is yet another table with 2 children and 1 adult and their bill comes out to be Rs.1000/-. Can the manager estimate the consumption of a Child/Adult? This is popularly called the <em>Simultaneous Equations</em> and we all remember from our school days, multiple ways in which these can be solved.<br />\n\\(3A + 1C = 1200\\) <br />\n\\(1A + 2C = 1000\\)</p>",
+  "<p>While we were taught the so called two variables and two unknowns, what if there were more equations than unknowns?<br />\n\\(3A + 1C = 1200\\) <br />\n\\(1A + 2C = 1000\\)  <br />\n\\(1A + 1C =  900\\)</p>",
+  "<p>Note that the previous question can be modelled as a matrix:</p>\n\n    <p>\\(3A + 1C = 1200\\) <br />\n\\(1A + 2C = 1000\\)  <br />\n\\(1A + 1C =  900\\)</p>\n\n    <p><u>Observe</u> this is same as :</p>\n\n    <p>\\(\\left( \\begin{matrix} 3 &amp; 1 \\\\1 &amp; 2 \\\\1 &amp; 1 \\\\\\end{matrix}\\right)\\)\n\\(\\left(\n\\begin{matrix}\nA\\\\\nC\\\\\n\\end{matrix}\n\\right)\\)\n=\n\\(\\left(\n \\begin{matrix}\n 1200\\\\\n 1000\\\\\n 900\\\\\n \\end{matrix}\n\\right)\\)</p>",
+  "<p>One obvious way to solve this, is to guess the values :-). Can you get closer to the solution by guessing? Note that there is no solution to this question. You can just reduce the error. Do you see why?</p>",
+  "<p>In the figure below:\n<img src=\"../assets/img/markov2.png\" alt=\"fig1\" />\nIf 1000 people were to start in one state, what will be the distribution of people eventually?</p>",
+  "In the figure below:\n<img src=\"../assets/img/markov3.png\" alt=\"fig2\" />\nIf 1000 people were to start in one state, what will be the distribution of people eventually?"
+ ],
+ "3": [
+  "<p>Use Geogebra:\nDraw the vector \\(\\begin{bmatrix}1 \\\\\n1 \\\\\n\\end{bmatrix}\\). Find out all those vectors which are perpendicular to this vector.</p>",
+  "<p>Do you observe that we are asking for vectors \\(\\begin{bmatrix}x \\\\\ny \\\\\n\\end{bmatrix}\\) such that,\n\\(\\begin{bmatrix}1 &amp; 1 \\\\\n\\end{bmatrix}  \\begin{bmatrix} x\\\\ y \\\\ \\end{bmatrix}=0\\)</p>",
+  "<p>Use Geogebra and solve the above question with \\(\\begin{bmatrix}   1 \\\\\n1 \\\\\n\\end{bmatrix}\\) replaced by \\(\\begin{bmatrix}a \\\\\nb \\\\\n\\end{bmatrix}\\).Use \\((a,b)\\) as parameters and check what happens to \\((x,y)\\).</p>",
+  "<p>What is \\((x,y,z)\\) satisfying the following equation? (Use Geogebra)\n\\(\\begin{bmatrix}1 &amp; 2 &amp; 3\\\\\n\\end{bmatrix}  \\begin{bmatrix} x\\\\ y \\\\ z\\\\ \\end{bmatrix}=0\\)</p>",
+  "<p>Use Geogebra and plot all the points in the set below.\n\\(T= \\{ \\alpha(1,2,1) | \\alpha \\in \\mathbb{R}\\}\\)</p>",
+  "<p>Use Geogebra and plot all the points in the set below.\n\\(S= \\{ \\beta(2,7,3) | \\beta \\in \\mathbb{R}\\}\\)</p>",
+  "<p>Use Geogebra and plot all the points in the set below.\n\\(W= \\{\\alpha(1,2,1) + \\beta(2,7,3) | \\alpha,\\beta \\in \\mathbb{R}\\}\\)</p>",
+  "<p>In the set \\(W\\) of previous question. find out all the points \\((x,y,z)\\) satisfying the following: (Use Geogebra)\n\\(\\begin{bmatrix}w_1 &amp; w_2 &amp; w_3\\\\\n\\end{bmatrix}  \\begin{bmatrix} x\\\\ y \\\\ z\\\\ \\end{bmatrix}=0\\)\n where \\((w_1,w_2,w_3) \\in W\\). Note that \\(w_i\\)s are real numbers.</p>",
+  "<p>Given the matrix \\(A=\\begin{bmatrix}1 &amp; 2 &amp; 3\\\\ 4 &amp; 5 &amp;6\\\\ 7 &amp; 8 &amp; 9\\\\ \\end{bmatrix}\\), find out all the possible \\((x,y,z)\\) such that:\n\\(\\begin{bmatrix}1 &amp; 2 &amp; 3\\\\ 4 &amp; 5 &amp;6\\\\ 7 &amp; 8 &amp; 9\\\\ \\end{bmatrix} \\begin{bmatrix} x\\\\ y\\\\ z\\\\ \\end{bmatrix}=0\\)\n Observe carefully, what has this question got to do with previous five questions in this module</p>",
+  "<p>Given the matrix \\(A=\\begin{bmatrix}1 &amp; 2 &amp; 3\\\\ 4 &amp; 5 &amp;6\\\\ 7 &amp; 8 &amp; 9\\\\ \\end{bmatrix}\\) what does the following three sets represent?<br />\n(i) \\(\\mathscr{R}=\\{\\alpha(1,2,3) + \\beta(4,5,6) + \\gamma(7,8,9) |\\alpha, \\beta, \\gamma\\in \\mathbb{R}\\}\\)<br />\n(ii) \\(C=\\{\\alpha(1,4,7) + \\beta(2,5,8) + \\gamma(3,6,9) | \\alpha, \\beta, \\gamma \\in \\mathbb{R}\\}\\)<br />\n(iii) \\(N=\\{(x,y,z)|x(1,4,7) + y(2,5,8) + z(3,6,9) = 0 \\}\\)<br />\n Use only Geogebra :)</p>",
+  "<p>Did you observe that every vector of \\(\\mathscr{R}\\) is perpendicular to every vector of \\(N\\)?</p>",
+  "<p>Consider the matrix \\(B=\\begin{bmatrix} 1 &amp; 2 \\\\ 2 &amp; 4\\\\ \\end{bmatrix}\\). Draw the line \\(2y+x=4\\). Seeing the matrix \\(B\\) as a function \\(B:\\mathbb{R^2}\\mapsto \\mathbb{R^2}\\),<br /> where does \\(B\\) takes the line  \\(2y+x=4\\)?<br />\nWhere does it take:<br />\ni)\\(2y+x=10\\)<br />\nii)\\(2y+x=62\\)<br />\niii)\\(2y+x=1800\\)</p>",
+  "<p>In general \\(B=\\begin{bmatrix} 1 &amp; 2 \\\\ 2 &amp; 4\\\\ \\end{bmatrix}:\\mathbb{R^2}\\mapsto \\mathbb{R^2}\\), where does this function take \\(2y+x=k\\)?(where \\(k\\) is a constant)</p>",
+  "<p>Given \\(B=\\begin{bmatrix} 1 &amp; 2 \\\\ 2 &amp; 4\\\\ \\end{bmatrix}:\\mathbb{R^2}\\mapsto \\mathbb{R^2}\\). What is the range of this function?</p>",
+  "<p>You have achieved the required wisdom if you have realized that: <br />\n\\(B=\\begin{bmatrix} 1 &amp; 2 \\\\ 2 &amp; 4\\\\ \\end{bmatrix}:\\mathbb{R^2}\\mapsto \\mathbb{R^2}\\). <br />\n“ \\(B\\) collapses a dimension “.<br /></p>"
+ ],
+ "4": [
+  "<p>Given the matrix \\(M=\\begin{bmatrix} 1 &amp; 3 \\\\ 2 &amp; 6\\\\ \\end{bmatrix}\\). Use Geogebra to plot \\(\\mathscr{R}\\), \\(\\mathscr{C}\\) &amp; \\(\\mathscr{N}\\). what do you observe?<br />\n(i) \\(\\mathscr{R}=\\{\\alpha(1,3) + \\beta(2,6) | \\alpha, \\beta\\in \\mathbb{R}\\}\\)<br />\n(ii) \\(\\mathscr{C}=\\{\\alpha(1,2) + \\beta(3,6) | \\alpha, \\beta\\in \\mathbb{R}\\}\\)<br />\n(iii) \\(\\mathscr{N}=\\{(x,y)| x(1,2) + y(3,6) = 0, \\forall x,y\\in \\mathbb{R} \\}\\)<br /></p>",
+  "<p>Note that \\(\\mathscr{R}\\) and \\(\\mathscr{N}\\) are orthogonal.<br /></p>",
+  "<p>What is  the null-space of \\(M=\\begin{bmatrix} 1 &amp; 3 \\\\ 2 &amp; 6\\\\ \\end{bmatrix}\\) &amp; the null-space of \\(M^T\\)?<br /></p>",
+  "<p>Do you observe that \\(C(M)\\) ⊥ \\(N(M^T)\\) ,   \\(R(M)\\) ⊥ \\(N(M)\\) ?<br /></p>",
+  "<p>Consider \\(A=\\begin{bmatrix} 1 &amp; 2 &amp; 3 \\\\ 4 &amp; 5 &amp; 6 \\\\ 7 &amp; 8 &amp; 9 \\\\ \\end{bmatrix}\\). What is \\(N(A)\\), \\(C(A)\\), \\(R(A)\\), \\(N(A^T)\\).<br /></p>",
+  "<p>Consider a 4x4 matrix \\(M\\): \\(\\mathbb{R^4}\\mapsto \\mathbb{R^4}\\) whose range is<br />\na) \\(4-Dimension\\)<br />\nb) \\(3-Dimension\\) <br />\nc) \\(2-Dimension\\) <br />\nd) \\(1-Dimension\\) <br />\ne) \\(0-Dimension\\) <br />\nGive an example each for all the above 5 cases.<br /></p>",
+  "<p>Consider \\(A : \\mathbb{R^{3}} \\to \\mathbb{R^{3}}\\)<br />\na) Show that if the range contains a point \\((a,b,c)\\), then it should contain the entire set \\(S\\), defined by:\n\\(S= \\{\\alpha(a, b,c)| \\alpha \\in \\mathbb{R}\\}\\). <br />\nb) Show that if the range contains the points \\((a,b,c)\\) and \\((d,e,f)\\), then the range contains the entire set \\(T\\) defined by:\n\\(T=\\{\\alpha(a,b,c) + \\beta(d,e,f) \\thinspace|\\thinspace  \\alpha,\\beta\\in \\mathbb{R}\\}\\).<br />\nc) Note: \\(S\\) is of the dimension \\(1\\), but \\(T\\) need’nt be of dimension \\(2\\). Think!</p>"
+ ],
+ "5": [
+  "<p>Give an example of two  \\(2-dim\\) subspaces in \\(\\mathbb{R^{3}}\\). Let us call it \\(S_1, S_2\\).</p>",
+  "<p>Let \\(S_3\\) be all those vectors perpendicular to \\(S_1\\). \\(S_4\\) be that of \\(S_2\\).</p>",
+  "<p>Find a matrix \\(M\\) whose Null-Space is \\(S_3\\). column space is \\(S_2\\).</p>",
+  "<p>What does \\(S_1\\) and \\(S_4\\) represent?</p>",
+  "<p>Do you observe there is a bijection from \\(S_1  \\to S_2\\)?</p>"
+ ],
+ "6": [
+  "<p>Recommender System</p>",
+  "<p>Page Ranking</p>",
+  "<p>Dimensionality Reduction</p>"
+ ]
+}
